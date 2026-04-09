@@ -1,0 +1,1315 @@
+[
+  {
+    "material_id": "c2db_00001",
+    "formula": "MoS2",
+    "elements": [
+      "Mo",
+      "S"
+    ],
+    "bandgap_gga": 1.8,
+    "formation_energy": -0.9,
+    "e_above_hull": 0.01,
+    "exfoliation_energy": 0.3,
+    "stability": "stable",
+    "spacegroup": "P6_3/mmc",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00002",
+    "formula": "WS2",
+    "elements": [
+      "W",
+      "S"
+    ],
+    "bandgap_gga": 2.0,
+    "formation_energy": -0.8,
+    "e_above_hull": 0.02,
+    "exfoliation_energy": 0.35,
+    "stability": "stable",
+    "spacegroup": "P6_3/mmc",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00003",
+    "formula": "MoSe2",
+    "elements": [
+      "Mo",
+      "Se"
+    ],
+    "bandgap_gga": 1.5,
+    "formation_energy": -0.7,
+    "e_above_hull": 0.03,
+    "exfoliation_energy": 0.32,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00004",
+    "formula": "WSe2",
+    "elements": [
+      "W",
+      "Se"
+    ],
+    "bandgap_gga": 1.7,
+    "formation_energy": -0.6,
+    "e_above_hull": 0.04,
+    "exfoliation_energy": 0.33,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00005",
+    "formula": "MoTe2",
+    "elements": [
+      "Mo",
+      "Te"
+    ],
+    "bandgap_gga": 1.1,
+    "formation_energy": -0.5,
+    "e_above_hull": 0.05,
+    "exfoliation_energy": 0.3,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00006",
+    "formula": "WTe2",
+    "elements": [
+      "W",
+      "Te"
+    ],
+    "bandgap_gga": 0.8,
+    "formation_energy": -0.4,
+    "e_above_hull": 0.06,
+    "exfoliation_energy": 0.29,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00007",
+    "formula": "NbS2",
+    "elements": [
+      "Nb",
+      "S"
+    ],
+    "bandgap_gga": 0.5,
+    "formation_energy": -0.6,
+    "e_above_hull": 0.04,
+    "exfoliation_energy": 0.28,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00008",
+    "formula": "NbSe2",
+    "elements": [
+      "Nb",
+      "Se"
+    ],
+    "bandgap_gga": 0.3,
+    "formation_energy": -0.5,
+    "e_above_hull": 0.05,
+    "exfoliation_energy": 0.27,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00009",
+    "formula": "TaS2",
+    "elements": [
+      "Ta",
+      "S"
+    ],
+    "bandgap_gga": 0.4,
+    "formation_energy": -0.5,
+    "e_above_hull": 0.06,
+    "exfoliation_energy": 0.26,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00010",
+    "formula": "TaSe2",
+    "elements": [
+      "Ta",
+      "Se"
+    ],
+    "bandgap_gga": 0.2,
+    "formation_energy": -0.4,
+    "e_above_hull": 0.07,
+    "exfoliation_energy": 0.25,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00011",
+    "formula": "VS2",
+    "elements": [
+      "V",
+      "S"
+    ],
+    "bandgap_gga": 0.6,
+    "formation_energy": -0.7,
+    "e_above_hull": 0.03,
+    "exfoliation_energy": 0.29,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00012",
+    "formula": "VSe2",
+    "elements": [
+      "V",
+      "Se"
+    ],
+    "bandgap_gga": 0.4,
+    "formation_energy": -0.6,
+    "e_above_hull": 0.04,
+    "exfoliation_energy": 0.28,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00013",
+    "formula": "TiS2",
+    "elements": [
+      "Ti",
+      "S"
+    ],
+    "bandgap_gga": 0.0,
+    "formation_energy": -0.8,
+    "e_above_hull": 0.02,
+    "exfoliation_energy": 0.27,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00014",
+    "formula": "TiSe2",
+    "elements": [
+      "Ti",
+      "Se"
+    ],
+    "bandgap_gga": 0.1,
+    "formation_energy": -0.7,
+    "e_above_hull": 0.03,
+    "exfoliation_energy": 0.26,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00015",
+    "formula": "ZrS2",
+    "elements": [
+      "Zr",
+      "S"
+    ],
+    "bandgap_gga": 1.6,
+    "formation_energy": -0.6,
+    "e_above_hull": 0.04,
+    "exfoliation_energy": 0.25,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00016",
+    "formula": "ZrSe2",
+    "elements": [
+      "Zr",
+      "Se"
+    ],
+    "bandgap_gga": 1.4,
+    "formation_energy": -0.5,
+    "e_above_hull": 0.05,
+    "exfoliation_energy": 0.24,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00017",
+    "formula": "HfS2",
+    "elements": [
+      "Hf",
+      "S"
+    ],
+    "bandgap_gga": 1.7,
+    "formation_energy": -0.5,
+    "e_above_hull": 0.06,
+    "exfoliation_energy": 0.23,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00018",
+    "formula": "HfSe2",
+    "elements": [
+      "Hf",
+      "Se"
+    ],
+    "bandgap_gga": 1.5,
+    "formation_energy": -0.4,
+    "e_above_hull": 0.07,
+    "exfoliation_energy": 0.22,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00019",
+    "formula": "Ti3C2",
+    "elements": [
+      "Ti",
+      "C"
+    ],
+    "bandgap_gga": 0.0,
+    "formation_energy": -1.0,
+    "e_above_hull": 0.01,
+    "exfoliation_energy": 0.2,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00020",
+    "formula": "Ti2C",
+    "elements": [
+      "Ti",
+      "C"
+    ],
+    "bandgap_gga": 0.0,
+    "formation_energy": -0.9,
+    "e_above_hull": 0.02,
+    "exfoliation_energy": 0.19,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00021",
+    "formula": "V2C",
+    "elements": [
+      "V",
+      "C"
+    ],
+    "bandgap_gga": 0.0,
+    "formation_energy": -0.8,
+    "e_above_hull": 0.03,
+    "exfoliation_energy": 0.18,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00022",
+    "formula": "Nb2C",
+    "elements": [
+      "Nb",
+      "C"
+    ],
+    "bandgap_gga": 0.0,
+    "formation_energy": -0.7,
+    "e_above_hull": 0.04,
+    "exfoliation_energy": 0.17,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00023",
+    "formula": "Ta2C",
+    "elements": [
+      "Ta",
+      "C"
+    ],
+    "bandgap_gga": 0.0,
+    "formation_energy": -0.6,
+    "e_above_hull": 0.05,
+    "exfoliation_energy": 0.16,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00024",
+    "formula": "Mo2C",
+    "elements": [
+      "Mo",
+      "C"
+    ],
+    "bandgap_gga": 0.0,
+    "formation_energy": -0.5,
+    "e_above_hull": 0.06,
+    "exfoliation_energy": 0.15,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00025",
+    "formula": "W2C",
+    "elements": [
+      "W",
+      "C"
+    ],
+    "bandgap_gga": 0.0,
+    "formation_energy": -0.4,
+    "e_above_hull": 0.07,
+    "exfoliation_energy": 0.14,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00026",
+    "formula": "Ti3N2",
+    "elements": [
+      "Ti",
+      "N"
+    ],
+    "bandgap_gga": 0.0,
+    "formation_energy": -1.2,
+    "e_above_hull": 0.01,
+    "exfoliation_energy": 0.21,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00027",
+    "formula": "V2N",
+    "elements": [
+      "V",
+      "N"
+    ],
+    "bandgap_gga": 0.0,
+    "formation_energy": -1.1,
+    "e_above_hull": 0.02,
+    "exfoliation_energy": 0.2,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00028",
+    "formula": "C",
+    "elements": [
+      "C"
+    ],
+    "bandgap_gga": 0.0,
+    "formation_energy": -0.8,
+    "e_above_hull": 0.01,
+    "exfoliation_energy": 0.35,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 1,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00029",
+    "formula": "BN",
+    "elements": [
+      "B",
+      "N"
+    ],
+    "bandgap_gga": 5.5,
+    "formation_energy": -0.9,
+    "e_above_hull": 0.02,
+    "exfoliation_energy": 0.34,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00030",
+    "formula": "P",
+    "elements": [
+      "P"
+    ],
+    "bandgap_gga": 2.0,
+    "formation_energy": -0.5,
+    "e_above_hull": 0.03,
+    "exfoliation_energy": 0.3,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 1,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00031",
+    "formula": "As",
+    "elements": [
+      "As"
+    ],
+    "bandgap_gga": 1.5,
+    "formation_energy": -0.4,
+    "e_above_hull": 0.04,
+    "exfoliation_energy": 0.29,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 1,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00032",
+    "formula": "Sb",
+    "elements": [
+      "Sb"
+    ],
+    "bandgap_gga": 1.0,
+    "formation_energy": -0.3,
+    "e_above_hull": 0.05,
+    "exfoliation_energy": 0.28,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 1,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00033",
+    "formula": "Bi",
+    "elements": [
+      "Bi"
+    ],
+    "bandgap_gga": 0.5,
+    "formation_energy": -0.2,
+    "e_above_hull": 0.06,
+    "exfoliation_energy": 0.27,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 1,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00034",
+    "formula": "GaS",
+    "elements": [
+      "Ga",
+      "S"
+    ],
+    "bandgap_gga": 3.0,
+    "formation_energy": -0.6,
+    "e_above_hull": 0.03,
+    "exfoliation_energy": 0.32,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00035",
+    "formula": "GaSe",
+    "elements": [
+      "Ga",
+      "Se"
+    ],
+    "bandgap_gga": 2.1,
+    "formation_energy": -0.5,
+    "e_above_hull": 0.04,
+    "exfoliation_energy": 0.31,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00036",
+    "formula": "InSe",
+    "elements": [
+      "In",
+      "Se"
+    ],
+    "bandgap_gga": 1.8,
+    "formation_energy": -0.4,
+    "e_above_hull": 0.05,
+    "exfoliation_energy": 0.3,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00037",
+    "formula": "GeS",
+    "elements": [
+      "Ge",
+      "S"
+    ],
+    "bandgap_gga": 2.2,
+    "formation_energy": -0.5,
+    "e_above_hull": 0.04,
+    "exfoliation_energy": 0.33,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00038",
+    "formula": "GeSe",
+    "elements": [
+      "Ge",
+      "Se"
+    ],
+    "bandgap_gga": 1.6,
+    "formation_energy": -0.4,
+    "e_above_hull": 0.05,
+    "exfoliation_energy": 0.32,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00039",
+    "formula": "SnS",
+    "elements": [
+      "Sn",
+      "S"
+    ],
+    "bandgap_gga": 1.4,
+    "formation_energy": -0.3,
+    "e_above_hull": 0.06,
+    "exfoliation_energy": 0.31,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00040",
+    "formula": "SnSe",
+    "elements": [
+      "Sn",
+      "Se"
+    ],
+    "bandgap_gga": 1.1,
+    "formation_energy": -0.2,
+    "e_above_hull": 0.07,
+    "exfoliation_energy": 0.3,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00041",
+    "formula": "CrI3",
+    "elements": [
+      "Cr",
+      "I"
+    ],
+    "bandgap_gga": 1.1,
+    "formation_energy": -0.4,
+    "e_above_hull": 0.05,
+    "exfoliation_energy": 0.28,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00042",
+    "formula": "CrBr3",
+    "elements": [
+      "Cr",
+      "Br"
+    ],
+    "bandgap_gga": 1.2,
+    "formation_energy": -0.3,
+    "e_above_hull": 0.06,
+    "exfoliation_energy": 0.27,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00043",
+    "formula": "CrCl3",
+    "elements": [
+      "Cr",
+      "Cl"
+    ],
+    "bandgap_gga": 1.3,
+    "formation_energy": -0.2,
+    "e_above_hull": 0.07,
+    "exfoliation_energy": 0.26,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00044",
+    "formula": "FeCl2",
+    "elements": [
+      "Fe",
+      "Cl"
+    ],
+    "bandgap_gga": 0.8,
+    "formation_energy": -0.5,
+    "e_above_hull": 0.04,
+    "exfoliation_energy": 0.25,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00045",
+    "formula": "NiCl2",
+    "elements": [
+      "Ni",
+      "Cl"
+    ],
+    "bandgap_gga": 1.0,
+    "formation_energy": -0.4,
+    "e_above_hull": 0.05,
+    "exfoliation_energy": 0.24,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00046",
+    "formula": "CoCl2",
+    "elements": [
+      "Co",
+      "Cl"
+    ],
+    "bandgap_gga": 0.9,
+    "formation_energy": -0.3,
+    "e_above_hull": 0.06,
+    "exfoliation_energy": 0.23,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 2,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00047",
+    "formula": "MoSi2N4",
+    "elements": [
+      "Mo",
+      "Si",
+      "N"
+    ],
+    "bandgap_gga": 1.8,
+    "formation_energy": -1.2,
+    "e_above_hull": 0.01,
+    "exfoliation_energy": 0.25,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 3,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00048",
+    "formula": "WSi2N4",
+    "elements": [
+      "W",
+      "Si",
+      "N"
+    ],
+    "bandgap_gga": 1.9,
+    "formation_energy": -1.1,
+    "e_above_hull": 0.02,
+    "exfoliation_energy": 0.24,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 3,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00049",
+    "formula": "NbSi2N4",
+    "elements": [
+      "Nb",
+      "Si",
+      "N"
+    ],
+    "bandgap_gga": 1.7,
+    "formation_energy": -1.0,
+    "e_above_hull": 0.03,
+    "exfoliation_energy": 0.23,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 3,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00050",
+    "formula": "TaSi2N4",
+    "elements": [
+      "Ta",
+      "Si",
+      "N"
+    ],
+    "bandgap_gga": 1.6,
+    "formation_energy": -0.9,
+    "e_above_hull": 0.04,
+    "exfoliation_energy": 0.22,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 3,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00051",
+    "formula": "MoGe2N4",
+    "elements": [
+      "Mo",
+      "Ge",
+      "N"
+    ],
+    "bandgap_gga": 1.5,
+    "formation_energy": -0.8,
+    "e_above_hull": 0.05,
+    "exfoliation_energy": 0.21,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 3,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00052",
+    "formula": "WGe2N4",
+    "elements": [
+      "W",
+      "Ge",
+      "N"
+    ],
+    "bandgap_gga": 1.6,
+    "formation_energy": -0.7,
+    "e_above_hull": 0.06,
+    "exfoliation_energy": 0.2,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 3,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00053",
+    "formula": "MoS2/WS2",
+    "elements": [
+      "Mo",
+      "W",
+      "S"
+    ],
+    "bandgap_gga": 1.9,
+    "formation_energy": -0.8,
+    "e_above_hull": 0.03,
+    "exfoliation_energy": 0.3,
+    "stability": "stable",
+    "spacegroup": "P6_3/mmc",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 3,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00054",
+    "formula": "MoS2/graphene",
+    "elements": [
+      "Mo",
+      "S",
+      "C"
+    ],
+    "bandgap_gga": 1.6,
+    "formation_energy": -0.7,
+    "e_above_hull": 0.04,
+    "exfoliation_energy": 0.29,
+    "stability": "stable",
+    "spacegroup": "P6_3/mmc",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 3,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00055",
+    "formula": "WS2/graphene",
+    "elements": [
+      "W",
+      "S",
+      "C"
+    ],
+    "bandgap_gga": 1.8,
+    "formation_energy": -0.6,
+    "e_above_hull": 0.05,
+    "exfoliation_energy": 0.28,
+    "stability": "stable",
+    "spacegroup": "P6_3/mmc",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 3,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00056",
+    "formula": "MoSe2/graphene",
+    "elements": [
+      "Mo",
+      "Se",
+      "C"
+    ],
+    "bandgap_gga": 1.4,
+    "formation_energy": -0.5,
+    "e_above_hull": 0.06,
+    "exfoliation_energy": 0.27,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 3,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00057",
+    "formula": "WSe2/graphene",
+    "elements": [
+      "W",
+      "Se",
+      "C"
+    ],
+    "bandgap_gga": 1.6,
+    "formation_energy": -0.4,
+    "e_above_hull": 0.07,
+    "exfoliation_energy": 0.26,
+    "stability": "stable",
+    "spacegroup": "Unknown",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 3,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00058",
+    "formula": "N-MoS2",
+    "elements": [
+      "N",
+      "Mo",
+      "S"
+    ],
+    "bandgap_gga": 1.7,
+    "formation_energy": -0.8,
+    "e_above_hull": 0.03,
+    "exfoliation_energy": 0.29,
+    "stability": "stable",
+    "spacegroup": "P6_3/mmc",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 3,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00059",
+    "formula": "P-MoS2",
+    "elements": [
+      "P",
+      "Mo",
+      "S"
+    ],
+    "bandgap_gga": 1.6,
+    "formation_energy": -0.7,
+    "e_above_hull": 0.04,
+    "exfoliation_energy": 0.28,
+    "stability": "stable",
+    "spacegroup": "P6_3/mmc",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 3,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00060",
+    "formula": "Co-MoS2",
+    "elements": [
+      "Co",
+      "Mo",
+      "S"
+    ],
+    "bandgap_gga": 1.5,
+    "formation_energy": -0.6,
+    "e_above_hull": 0.05,
+    "exfoliation_energy": 0.27,
+    "stability": "stable",
+    "spacegroup": "P6_3/mmc",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 3,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00061",
+    "formula": "Ni-MoS2",
+    "elements": [
+      "Ni",
+      "Mo",
+      "S"
+    ],
+    "bandgap_gga": 1.4,
+    "formation_energy": -0.5,
+    "e_above_hull": 0.06,
+    "exfoliation_energy": 0.26,
+    "stability": "stable",
+    "spacegroup": "P6_3/mmc",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 3,
+    "source": "C2DB"
+  },
+  {
+    "material_id": "c2db_00062",
+    "formula": "Fe-MoS2",
+    "elements": [
+      "Fe",
+      "Mo",
+      "S"
+    ],
+    "bandgap_gga": 1.3,
+    "formation_energy": -0.4,
+    "e_above_hull": 0.07,
+    "exfoliation_energy": 0.25,
+    "stability": "stable",
+    "spacegroup": "P6_3/mmc",
+    "lattice_parameters": {
+      "a": 3.16,
+      "b": 3.16,
+      "c": 12.3
+    },
+    "num_atoms": 3,
+    "source": "C2DB"
+  }
+]

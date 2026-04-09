@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_HfZrTaNb3VFeTeCSe
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.71372059
+_cell_length_b   5.79480189
+_cell_length_c   14.79572836
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HfZrTaNb3VFeTeCSe
+_chemical_formula_sum   'Hf1 Zr1 Ta1 Nb3 V1 Fe1 Te1 C1 Se1'
+_cell_volume   404.14645884
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  V  V0  1  0.21941454  0.12473149  0.39905714  1
+  Hf  Hf1  1  0.83226574  0.24115864  0.07595110  1
+  C  C2  1  0.42701568  0.90247470  0.04743279  1
+  Fe  Fe3  1  0.88398059  0.56776512  0.40012210  1
+  Zr  Zr4  1  0.58479450  0.64559793  0.12476514  1
+  Se  Se5  1  0.64450020  0.34886783  0.02257699  1
+  Ta  Ta6  1  0.84648757  0.70262300  0.30225317  1
+  Nb  Nb7  1  0.67442598  0.18647771  0.85994662  1
+  Nb  Nb8  1  0.71075635  0.89990053  0.48425714  1
+  Te  Te9  1  0.05245053  0.67845069  0.36720711  1
+  Nb  Nb10  1  0.65185495  0.55721796  0.11136904  1

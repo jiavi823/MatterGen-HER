@@ -1,0 +1,51 @@
+# generated using pymatgen
+data_HfTa3TiV3FeCoSi2NiTeMo2WC5Se2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.88731566
+_cell_length_b   3.08134353
+_cell_length_c   11.84592620
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HfTa3TiV3FeCoSi2NiTeMo2WC5Se2
+_chemical_formula_sum
+'Hf1 Ta3 Ti1 V3 Fe1 Co1 Si2 Ni1 Te1 Mo2 W1 C5 Se2'
+_cell_volume   141.89233966
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  C  C0  1  0.24858719  0.92760811  0.02999052  1
+  Se  Se1  1  0.42062374  0.64966276  0.21185292  1
+  Ni  Ni2  1  0.70354227  0.35020367  0.03833505  1
+  Mo  Mo3  1  0.30691042  0.46248362  0.30859176  1
+  C  C4  1  0.00581953  0.54949745  0.23933138  1
+  V  V5  1  0.91999622  0.05697818  0.60187240  1
+  V  V6  1  0.43559932  0.80156226  0.77420992  1
+  C  C7  1  0.88567486  0.62904375  0.67262237  1
+  Hf  Hf8  1  0.48375156  0.84672031  0.56311445  1
+  Fe  Fe9  1  0.82182002  0.44096138  0.38677530  1
+  Ta  Ta10  1  0.15045331  0.88904620  0.88479484  1
+  W  W11  1  0.03127444  0.32741416  0.40799696  1
+  Ti  Ti12  1  0.10725532  0.26117175  0.01224874  1
+  Si  Si13  1  0.50741662  0.87731612  0.01913544  1
+  Co  Co14  1  0.85677947  0.13673177  0.48728891  1
+  Ta  Ta15  1  0.84224050  0.13987101  0.60190163  1
+  C  C16  1  0.98396973  0.27230589  0.71296511  1
+  Te  Te17  1  0.24416285  0.73361984  0.49774650  1
+  Mo  Mo18  1  0.71544304  0.42739358  0.40645119  1
+  V  V19  1  0.87073167  0.68852208  0.21587133  1
+  C  C20  1  0.39422511  0.60748160  0.37607265  1
+  Se  Se21  1  0.71859344  0.05496564  0.54099974  1
+  Si  Si22  1  0.57245160  0.81640145  0.63143670  1
+  Ta  Ta23  1  0.06963743  0.81590039  0.44677656  1

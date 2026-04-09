@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_HfZrTiNbFe2MoCSeS
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.89002749
+_cell_length_b   5.16883415
+_cell_length_c   15.71242944
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HfZrTiNbFe2MoCSeS
+_chemical_formula_sum   'Hf1 Zr1 Ti1 Nb1 Fe2 Mo1 C1 Se1 S1'
+_cell_volume   315.92835637
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.12586784  0.13266986  0.22589804  1
+  Hf  Hf1  1  0.65559901  0.49207919  0.96175490  1
+  Zr  Zr2  1  0.19127227  0.61022820  0.79091190  1
+  S  S3  1  0.73779247  0.33933497  0.27586053  1
+  Fe  Fe4  1  0.93060677  0.26813390  0.38046496  1
+  Nb  Nb5  1  0.91453613  0.58739280  0.65463296  1
+  Fe  Fe6  1  0.00634188  0.07873366  0.67643356  1
+  Mo  Mo7  1  0.81137767  0.03879632  0.46487960  1
+  Se  Se8  1  0.29703981  0.27412420  0.03016677  1
+  C  C9  1  0.81183656  0.98302679  0.18621155  1

@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_ZrTaNbCo3MoP2WCSeS
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.61571784
+_cell_length_b   4.79073174
+_cell_length_c   14.65443514
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZrTaNbCo3MoP2WCSeS
+_chemical_formula_sum   'Zr1 Ta1 Nb1 Co3 Mo1 P2 W1 C1 Se1 S1'
+_cell_volume   394.25409624
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  S  S0  1  0.68622446  0.24803229  0.64369153  1
+  C  C1  1  0.74237498  0.31985389  0.20925411  1
+  Co  Co2  1  0.04291453  0.12351631  0.00338482  1
+  Co  Co3  1  0.60171648  0.55996258  0.82827826  1
+  Se  Se4  1  0.91745226  0.13326583  0.94537672  1
+  Mo  Mo5  1  0.15415359  0.53951447  0.87234427  1
+  Ta  Ta6  1  0.76148321  0.90630033  0.73209125  1
+  Co  Co7  1  0.74774886  0.16520985  0.01308352  1
+  P  P8  1  0.86908368  0.58498124  0.12183881  1
+  W  W9  1  0.93192643  0.51549762  0.61169011  1
+  Zr  Zr10  1  0.11358857  0.17452662  0.94189242  1
+  P  P11  1  0.32435379  0.75018867  0.39400707  1
+  Nb  Nb12  1  0.89138640  0.67286028  0.71638183  1

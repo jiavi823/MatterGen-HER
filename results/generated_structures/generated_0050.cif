@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Hf2ZrTa2NbCoNiPC2N
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.39838439
+_cell_length_b   5.47044096
+_cell_length_c   13.56267769
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Hf2ZrTa2NbCoNiPC2N
+_chemical_formula_sum   'Hf2 Zr1 Ta2 Nb1 Co1 Ni1 P1 C2 N1'
+_cell_volume   326.33297281
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hf  Hf0  1  0.22299055  0.20259994  0.96354605  1
+  Zr  Zr1  1  0.18109228  0.81232891  0.77910900  1
+  C  C2  1  0.67868977  0.09701118  0.17707417  1
+  Co  Co3  1  0.19186394  0.47769001  0.42063690  1
+  Ta  Ta4  1  0.81217156  0.47715395  0.88205951  1
+  Ni  Ni5  1  0.79184079  0.52726116  0.81198960  1
+  N  N6  1  0.44035961  0.17795572  0.79940128  1
+  Ta  Ta7  1  0.11202584  0.46303590  0.02389795  1
+  Nb  Nb8  1  0.24641350  0.11821313  0.08245794  1
+  P  P9  1  0.09140508  0.77973396  0.78293851  1
+  C  C10  1  0.70310380  0.20725249  0.86307615  1
+  Hf  Hf11  1  0.46257361  0.86291233  0.47424897  1

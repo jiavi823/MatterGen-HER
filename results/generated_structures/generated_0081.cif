@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Hf2ZrNb2V2Co2Si2NiMoPWSeS2N3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.11146147
+_cell_length_b   5.68118574
+_cell_length_c   16.90781817
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Hf2ZrNb2V2Co2Si2NiMoPWSeS2N3
+_chemical_formula_sum
+'Hf2 Zr1 Nb2 V2 Co2 Si2 Ni1 Mo1 P1 W1 Se1 S2 N3'
+_cell_volume   298.87596019
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr  Zr0  1  0.56413846  0.44671746  0.70040598  1
+  Hf  Hf1  1  0.97781802  0.77760404  0.62779311  1
+  N  N2  1  0.85274935  0.02406690  0.15099667  1
+  V  V3  1  0.21866429  0.33066695  0.61582778  1
+  V  V4  1  0.04093633  0.20815863  0.95371499  1
+  Co  Co5  1  0.45685174  0.08642814  0.22602936  1
+  Hf  Hf6  1  0.23562564  0.26206347  0.37254808  1
+  Nb  Nb7  1  0.84954588  0.95468996  0.54108621  1
+  Se  Se8  1  0.67327652  0.02603599  0.20404269  1
+  Ni  Ni9  1  0.10306787  0.32672124  0.71365138  1
+  S  S10  1  0.52265870  0.61367613  0.30569351  1
+  N  N11  1  0.35545735  0.20112760  0.20173499  1
+  S  S12  1  0.68866567  0.43536606  0.46544550  1
+  Nb  Nb13  1  0.61112673  0.94201468  0.21470022  1
+  P  P14  1  0.19765727  0.32100971  0.94190976  1
+  Co  Co15  1  0.45912794  0.88441835  0.35675752  1
+  Si  Si16  1  0.49624300  0.21708057  0.48501306  1
+  Si  Si17  1  0.92564063  0.70838479  0.76414387  1
+  W  W18  1  0.12493997  0.90653005  0.94942961  1
+  N  N19  1  0.65527363  0.45787339  0.10236029  1
+  Mo  Mo20  1  0.31545572  0.84995950  0.52333627  1

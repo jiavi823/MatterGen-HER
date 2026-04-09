@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_Zr2TiVCoSiTe3CSe2N
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.83166671
+_cell_length_b   3.46623410
+_cell_length_c   15.30249083
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zr2TiVCoSiTe3CSe2N
+_chemical_formula_sum   'Zr2 Ti1 V1 Co1 Si1 Te3 C1 Se2 N1'
+_cell_volume   309.32335591
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Se  Se0  1  0.85617955  0.87663906  0.05959301  1
+  Te  Te1  1  0.30147135  0.48818139  0.67799050  1
+  Zr  Zr2  1  0.41980179  0.89876283  0.71324470  1
+  Se  Se3  1  0.09270231  0.19155832  0.05449561  1
+  C  C4  1  0.40875156  0.02281313  0.10193470  1
+  Te  Te5  1  0.26413759  0.22927555  0.56410003  1
+  N  N6  1  0.53249648  0.18581429  0.28064408  1
+  V  V7  1  0.53564465  0.54911288  0.73308967  1
+  Te  Te8  1  0.37272945  0.89405539  0.68105626  1
+  Zr  Zr9  1  0.99381009  0.31527439  0.56546905  1
+  Si  Si10  1  0.46632779  0.82744409  0.15414357  1
+  Ti  Ti11  1  0.58715958  0.43910043  0.67383142  1
+  Co  Co12  1  0.23509507  0.71328480  0.12507705  1

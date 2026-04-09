@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_HfZrVNiTe2MoP2S2N
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.78829087
+_cell_length_b   3.59037319
+_cell_length_c   11.75549691
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HfZrVNiTe2MoP2S2N
+_chemical_formula_sum   'Hf1 Zr1 V1 Ni1 Te2 Mo1 P2 S2 N1'
+_cell_volume   244.30419861
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hf  Hf0  1  0.74638128  0.17692720  0.58414062  1
+  Mo  Mo1  1  0.27416973  0.04571006  0.66990041  1
+  P  P2  1  0.84658222  0.13242585  0.09131206  1
+  Te  Te3  1  0.94248273  0.04834202  0.33286761  1
+  Te  Te4  1  0.17672506  0.38232614  0.87028743  1
+  Zr  Zr5  1  0.37892940  0.12581215  0.90514734  1
+  S  S6  1  0.48202915  0.85141858  0.52624823  1
+  P  P7  1  0.95153636  0.25372541  0.28651336  1
+  Ni  Ni8  1  0.47030354  0.02925785  0.74637277  1
+  N  N9  1  0.09391620  0.77171326  0.05421208  1
+  V  V10  1  0.87973689  0.86979632  0.55482480  1
+  S  S11  1  0.88938128  0.89394105  0.19069545  1

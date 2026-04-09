@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ta2Ti2VFeTe2MoPW2C3Se3N2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.97211200
+_cell_length_b   4.55955770
+_cell_length_c   14.10985762
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ta2Ti2VFeTe2MoPW2C3Se3N2
+_chemical_formula_sum   'Ta2 Ti2 V1 Fe1 Te2 Mo1 P1 W2 C3 Se3 N2'
+_cell_volume   384.21409317
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Te  Te0  1  0.41760803  0.72691008  0.81745203  1
+  W  W1  1  0.97041663  0.75244116  0.66308304  1
+  Ta  Ta2  1  0.62846839  0.61058205  0.35948633  1
+  Ti  Ti3  1  0.28909244  0.05880385  0.14823786  1
+  N  N4  1  0.79947830  0.44116558  0.02124270  1
+  Ta  Ta5  1  0.36417904  0.86296633  0.29381486  1
+  V  V6  1  0.56751553  0.48494053  0.67199013  1
+  N  N7  1  0.84302223  0.46077475  0.30203670  1
+  C  C8  1  0.45630867  0.03535192  0.92695671  1
+  Se  Se9  1  0.06528565  0.30065069  0.15150601  1
+  W  W10  1  0.74472017  0.37580217  0.09820193  1
+  C  C11  1  0.39009789  0.11791018  0.10552538  1
+  C  C12  1  0.91262568  0.19015908  0.96034409  1
+  Se  Se13  1  0.98853270  0.07056179  0.10463016  1
+  Ti  Ti14  1  0.39526197  0.32057158  0.35034926  1
+  Se  Se15  1  0.95355457  0.87671864  0.98766278  1
+  Fe  Fe16  1  0.00120755  0.33609226  0.45319575  1
+  P  P17  1  0.98178558  0.14840582  0.05950246  1
+  Te  Te18  1  0.22558438  0.97391788  0.28610184  1
+  Mo  Mo19  1  0.07726646  0.75148438  0.68186333  1

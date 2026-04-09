@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_HfVFeSi2Ni3TePWC2(SN)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.96796561
+_cell_length_b   4.67551758
+_cell_length_c   11.74589729
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HfVFeSi2Ni3TePWC2(SN)2
+_chemical_formula_sum   'Hf1 V1 Fe1 Si2 Ni3 Te1 P1 W1 C2 S2 N2'
+_cell_volume   272.83147655
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  W  W0  1  0.05590232  0.07566270  0.04749518  1
+  V  V1  1  0.94064188  0.08650582  0.42419860  1
+  Ni  Ni2  1  0.13963648  0.10136284  0.30593954  1
+  Te  Te3  1  0.02609774  0.06483368  0.01724030  1
+  N  N4  1  0.79888669  0.05432088  0.29073526  1
+  Ni  Ni5  1  0.88155348  0.24079156  0.39511557  1
+  Ni  Ni6  1  0.83422187  0.76463288  0.96582957  1
+  C  C7  1  0.67792963  0.44789013  0.20628279  1
+  Si  Si8  1  0.25738408  0.47401340  0.11844381  1
+  C  C9  1  0.50268577  0.73854729  0.41204059  1
+  P  P10  1  0.40036886  0.07976612  0.35818219  1
+  S  S11  1  0.64276245  0.84515534  0.13561812  1
+  N  N12  1  0.04172256  0.05626448  0.37494643  1
+  Hf  Hf13  1  0.80762512  0.58144306  0.59315946  1
+  Fe  Fe14  1  0.41634514  0.28820794  0.91237570  1
+  Si  Si15  1  0.20444506  0.35265624  0.09251959  1
+  S  S16  1  0.52426147  0.62003666  0.81462570  1

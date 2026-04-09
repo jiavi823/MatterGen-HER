@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_ZrVCoNi2W2CSN
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.83400886
+_cell_length_b   4.95631189
+_cell_length_c   14.18573240
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZrVCoNi2W2CSN
+_chemical_formula_sum   'Zr1 V1 Co1 Ni2 W2 C1 S1 N1'
+_cell_volume   410.18282798
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  N  N0  1  0.90809722  0.55592541  0.13483739  1
+  W  W1  1  0.05006516  0.44463594  0.42493927  1
+  Co  Co2  1  0.35272422  0.01827786  0.71664804  1
+  C  C3  1  0.65429268  0.34466948  0.49447028  1
+  W  W4  1  0.17508079  0.22279906  0.77223916  1
+  V  V5  1  0.95826254  0.73261259  0.97112798  1
+  Ni  Ni6  1  0.98946071  0.44950174  0.47055226  1
+  S  S7  1  0.52314196  0.11039925  0.92477131  1
+  Ni  Ni8  1  0.05617989  0.69796325  0.26601044  1
+  Zr  Zr9  1  0.45332637  0.32917660  0.04246588  1

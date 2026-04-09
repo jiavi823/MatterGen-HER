@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_HfTi2VCoSiNiPW2N
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.57765041
+_cell_length_b   4.22691517
+_cell_length_c   19.90887717
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HfTi2VCoSiNiPW2N
+_chemical_formula_sum   'Hf1 Ti2 V1 Co1 Si1 Ni1 P1 W2 N1'
+_cell_volume   301.07049760
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.45086765  0.54882434  0.70942470  1
+  P  P1  1  0.76075291  0.51382818  0.88106648  1
+  Ti  Ti2  1  0.71902546  0.11461631  0.40129136  1
+  Si  Si3  1  0.76126276  0.69612374  0.54259813  1
+  N  N4  1  0.96437201  0.02216154  0.45316828  1
+  Hf  Hf5  1  0.14419361  0.79224225  0.19522805  1
+  V  V6  1  0.95132080  0.14298816  0.17538023  1
+  W  W7  1  0.10385749  0.85403164  0.36156379  1
+  W  W8  1  0.76902765  0.87504386  0.95026850  1
+  Co  Co9  1  0.78406427  0.65187654  0.04477227  1
+  Ni  Ni10  1  0.19653571  0.30389575  0.03073763  1

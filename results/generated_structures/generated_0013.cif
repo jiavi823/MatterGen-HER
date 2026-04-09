@@ -1,0 +1,51 @@
+# generated using pymatgen
+data_HfZrTaTi3NbV2Co2Si2Ni3Te4WSeSN
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.84061215
+_cell_length_b   3.81157803
+_cell_length_c   10.13782529
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HfZrTaTi3NbV2Co2Si2Ni3Te4WSeSN
+_chemical_formula_sum
+'Hf1 Zr1 Ta1 Ti3 Nb1 V2 Co2 Si2 Ni3 Te4 W1 Se1 S1 N1'
+_cell_volume   225.68774878
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  S  S0  1  0.75103361  0.54424309  0.19092029  1
+  Ni  Ni1  1  0.54445694  0.68094559  0.19399471  1
+  Te  Te2  1  0.53959272  0.19698879  0.64629319  1
+  Co  Co3  1  0.53762998  0.52713301  0.93556103  1
+  V  V4  1  0.87406852  0.89900465  0.62368721  1
+  Si  Si5  1  0.67531650  0.79346975  0.41156421  1
+  W  W6  1  0.74176927  0.36949292  0.43618358  1
+  Zr  Zr7  1  0.90310338  0.03890138  0.90622281  1
+  Co  Co8  1  0.79683641  0.62241865  0.11411196  1
+  Ti  Ti9  1  0.72272797  0.74693074  0.88586840  1
+  V  V10  1  0.78099968  0.10126826  0.32090195  1
+  Hf  Hf11  1  0.83838493  0.05239744  0.20872912  1
+  Nb  Nb12  1  0.60540702  0.19270314  0.97361396  1
+  Ti  Ti13  1  0.11570780  0.25851792  0.05824017  1
+  Te  Te14  1  0.98996719  0.27350588  0.82518169  1
+  Ni  Ni15  1  0.24327549  0.48710846  0.85844570  1
+  Ta  Ta16  1  0.82678192  0.38985087  0.96425487  1
+  N  N17  1  0.23686617  0.15425900  0.98138099  1
+  Si  Si18  1  0.52409881  0.51617517  0.94526788  1
+  Ti  Ti19  1  0.79862694  0.17109047  0.81774909  1
+  Te  Te20  1  0.67656253  0.50657499  0.09130896  1
+  Ni  Ni21  1  0.04501152  0.25869021  0.22896657  1
+  Se  Se22  1  0.18909438  0.45115676  0.91816534  1
+  Te  Te23  1  0.40996485  0.15618924  0.37440502  1

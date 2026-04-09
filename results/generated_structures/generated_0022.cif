@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_ZrTaV3Co3Ni2Te2CSe3S
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.76852322
+_cell_length_b   4.75887358
+_cell_length_c   12.02794670
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZrTaV3Co3Ni2Te2CSe3S
+_chemical_formula_sum   'Zr1 Ta1 V3 Co3 Ni2 Te2 C1 Se3 S1'
+_cell_volume   272.94777913
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  V  V0  1  0.58334489  0.57437439  0.53272441  1
+  Co  Co1  1  0.73285022  0.34739893  0.59225039  1
+  Te  Te2  1  0.07303149  0.83851304  0.58274646  1
+  Se  Se3  1  0.51908914  0.97761415  0.29164136  1
+  Co  Co4  1  0.17803640  0.92047640  0.44189954  1
+  V  V5  1  0.01030742  0.49888023  0.52105885  1
+  C  C6  1  0.33514693  0.25382204  0.68397856  1
+  Te  Te7  1  0.67181601  0.40089124  0.00814898  1
+  V  V8  1  0.66940443  0.79384863  0.43324015  1
+  Se  Se9  1  0.58667889  0.31244810  0.26817093  1
+  Ni  Ni10  1  0.92355846  0.02018129  0.07694157  1
+  S  S11  1  0.04604078  0.71191378  0.47246497  1
+  Ni  Ni12  1  0.51919683  0.34587146  0.15658312  1
+  Co  Co13  1  0.06256299  0.34782646  0.51292585  1
+  Ta  Ta14  1  0.75574050  0.04431443  0.44288131  1
+  Zr  Zr15  1  0.78328059  0.02835471  0.99805370  1
+  Se  Se16  1  0.67836625  0.25773719  0.84995583  1

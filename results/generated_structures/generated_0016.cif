@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_TaNb2FeCo2Si2NiTeP3W2Se
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.99300354
+_cell_length_b   5.14407688
+_cell_length_c   12.99208698
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TaNb2FeCo2Si2NiTeP3W2Se
+_chemical_formula_sum   'Ta1 Nb2 Fe1 Co2 Si2 Ni1 Te1 P3 W2 Se1'
+_cell_volume   400.52617647
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.47340739  0.94187670  0.88963061  1
+  Nb  Nb1  1  0.16021860  0.16503028  0.08609015  1
+  Te  Te2  1  0.09741404  0.41578093  0.39293680  1
+  Si  Si3  1  0.22154270  0.84018261  0.00618038  1
+  Ta  Ta4  1  0.04643513  0.01232137  0.93597309  1
+  Se  Se5  1  0.55558763  0.81033253  0.63165365  1
+  Si  Si6  1  0.15709568  0.47528026  0.25643077  1
+  Nb  Nb7  1  0.20425595  0.92337727  0.03174908  1
+  Co  Co8  1  0.46625484  0.16780223  0.37640103  1
+  W  W9  1  0.32316774  0.73192532  0.17983496  1
+  P  P10  1  0.02560443  0.60271704  0.48059757  1
+  Co  Co11  1  0.42001223  0.90585892  0.73918743  1
+  W  W12  1  0.63844853  0.69246854  0.23699821  1
+  P  P13  1  0.81737037  0.49985539  0.75055621  1
+  P  P14  1  0.58067597  0.26115850  0.76879192  1
+  Fe  Fe15  1  0.40157231  0.21268759  0.10840758  1

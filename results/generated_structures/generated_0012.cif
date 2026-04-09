@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_NbFeSiTe2Mo(WSe)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.18356048
+_cell_length_b   5.25188533
+_cell_length_c   11.46903062
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NbFeSiTe2Mo(WSe)2
+_chemical_formula_sum   'Nb1 Fe1 Si1 Te2 Mo1 W2 Se2'
+_cell_volume   312.22675620
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Se  Se0  1  0.57964437  0.41637787  0.89743590  1
+  Te  Te1  1  0.02899063  0.86124350  0.84525667  1
+  Te  Te2  1  0.77653045  0.79717973  0.91167387  1
+  Mo  Mo3  1  0.03086026  0.53251306  0.43938603  1
+  W  W4  1  0.27317645  0.27938825  0.04006050  1
+  Se  Se5  1  0.31440201  0.58818064  0.92656975  1
+  W  W6  1  0.61618276  0.37957934  0.92789986  1
+  Nb  Nb7  1  0.21155183  0.65411883  0.86245176  1
+  Si  Si8  1  0.06547744  0.29979554  0.53988710  1
+  Fe  Fe9  1  0.58096166  0.84778308  0.44037999  1

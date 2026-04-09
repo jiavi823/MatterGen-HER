@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_ZrTaTi2NbFeW2SeS
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.01199542
+_cell_length_b   3.28277698
+_cell_length_c   10.60728993
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZrTaTi2NbFeW2SeS
+_chemical_formula_sum   'Zr1 Ta1 Ti2 Nb1 Fe1 W2 Se1 S1'
+_cell_volume   174.52453295
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.40655816  0.37948286  0.29588333  1
+  W  W1  1  0.71968975  0.39088434  0.89910049  1
+  Ta  Ta2  1  0.60958938  0.17546301  0.29589694  1
+  S  S3  1  0.08672316  0.01368692  0.52795838  1
+  W  W4  1  0.74854735  0.71193878  0.92931620  1
+  Nb  Nb5  1  0.23248423  0.20230429  0.79022412  1
+  Fe  Fe6  1  0.08316237  0.73891849  0.21926111  1
+  Ti  Ti7  1  0.33196339  0.20983092  0.35808692  1
+  Se  Se8  1  0.54452043  0.62446254  0.06522006  1
+  Zr  Zr9  1  0.55682979  0.48551338  0.47474926  1

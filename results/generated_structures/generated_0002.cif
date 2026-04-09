@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_HfTaV2CoSiNi4TePSe
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.20936113
+_cell_length_b   4.48798781
+_cell_length_c   16.22685919
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HfTaV2CoSiNi4TePSe
+_chemical_formula_sum   'Hf1 Ta1 V2 Co1 Si1 Ni4 Te1 P1 Se1'
+_cell_volume   306.55070741
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  1  0.46111940  0.02095257  0.68040291  1
+  Ni  Ni1  1  0.70361162  0.43584364  0.13138378  1
+  Ni  Ni2  1  0.75774052  0.95415988  0.25540079  1
+  P  P3  1  0.07729724  0.54667062  0.11159900  1
+  V  V4  1  0.20235226  0.60036110  0.33023012  1
+  Si  Si5  1  0.98715697  0.98706284  0.12926818  1
+  V  V6  1  0.61831225  0.40275598  0.43864237  1
+  Ni  Ni7  1  0.72447251  0.10585234  0.85003580  1
+  Te  Te8  1  0.90943528  0.90124019  0.59766337  1
+  Hf  Hf9  1  0.66606459  0.11536966  0.59801182  1
+  Co  Co10  1  0.77634999  0.24882268  0.91082461  1
+  Se  Se11  1  0.34088247  0.72586040  0.36678526  1
+  Ni  Ni12  1  0.82915968  0.68973111  0.73119199  1

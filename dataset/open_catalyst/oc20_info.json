@@ -1,0 +1,9 @@
+{
+  "dataset_name": "OC20",
+  "description": "Contains ~2M DFT relaxations for catalyst discovery",
+  "download_links": {
+    "train": "https://dl.fbaipublicfiles.com/opencatalyst project/data/oc20_train_2M.pt",
+    "val": "https://dl.fbaipublicfiles.com/opencatalyst_project/data/oc20_val_is2re.pt",
+    "test": "https://dl.fbaipublicfiles.com/opencatalyst_project/data/oc20_test_is2re.pt"
+  }
+}

@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_Hf2Ta3Ti3NbVFeNi2Te2PWC2SeS2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.65523412
+_cell_length_b   3.72348125
+_cell_length_c   19.18083973
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Hf2Ta3Ti3NbVFeNi2Te2PWC2SeS2
+_chemical_formula_sum
+'Hf2 Ta3 Ti3 Nb1 V1 Fe1 Ni2 Te2 P1 W1 C2 Se1 S2'
+_cell_volume   403.89397669
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Te  Te0  1  0.22267118  0.11932004  0.07931280  1
+  C  C1  1  0.96528038  0.30360122  0.37799767  1
+  Ta  Ta2  1  0.26895091  0.01828086  0.92978931  1
+  Hf  Hf3  1  0.95337020  0.53147442  0.59836732  1
+  W  W4  1  0.85393259  0.68915319  0.75977880  1
+  P  P5  1  0.81320392  0.91014159  0.63408764  1
+  S  S6  1  0.40290971  0.47571942  0.87221872  1
+  Ti  Ti7  1  0.95656862  0.72511348  0.91362236  1
+  C  C8  1  0.75475343  0.10813721  0.58374689  1
+  Ta  Ta9  1  0.89090387  0.56550374  0.09971575  1
+  Ni  Ni10  1  0.16064771  0.02051650  0.29886579  1
+  Ta  Ta11  1  0.88694042  0.55618610  0.75766833  1
+  V  V12  1  0.85686540  0.49697333  0.96284272  1
+  Nb  Nb13  1  0.05859371  0.36173301  0.54701037  1
+  Fe  Fe14  1  0.98954554  0.48311537  0.47184213  1
+  Se  Se15  1  0.20031523  0.58147221  0.00752803  1
+  Hf  Hf16  1  0.83094443  0.53568444  0.35598662  1
+  Ti  Ti17  1  0.12954406  0.35066032  0.50859961  1
+  S  S18  1  0.76605126  0.43229027  0.77211735  1
+  Ti  Ti19  1  0.23988314  0.68902718  0.33154701  1
+  Te  Te20  1  0.35163081  0.69328701  0.53488365  1
+  Ni  Ni21  1  0.31515492  0.69296878  0.75369797  1

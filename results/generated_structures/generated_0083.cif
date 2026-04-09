@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ta2NbCoSiTeMo2WN
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.36535285
+_cell_length_b   4.61930822
+_cell_length_c   15.09590931
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ta2NbCoSiTeMo2WN
+_chemical_formula_sum   'Ta2 Nb1 Co1 Si1 Te1 Mo2 W1 N1'
+_cell_volume   374.14031490
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mo  Mo0  1  0.82067696  0.31435096  0.03161873  1
+  Ta  Ta1  1  0.14754235  0.14161675  0.88129787  1
+  Ta  Ta2  1  0.57613080  0.29334663  0.15417720  1
+  Co  Co3  1  0.50437971  0.53973530  0.83632155  1
+  N  N4  1  0.91680445  0.24889949  0.07747188  1
+  Si  Si5  1  0.24404972  0.63212927  0.33662176  1
+  Te  Te6  1  0.66615435  0.70423003  0.27646315  1
+  Nb  Nb7  1  0.39218465  0.00315346  0.43898397  1
+  W  W8  1  0.95122065  0.98374276  0.73269826  1
+  Mo  Mo9  1  0.78557193  0.73572191  0.63276141  1

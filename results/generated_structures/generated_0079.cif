@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_NbV2FeSi2NiP2SN2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.02768353
+_cell_length_b   4.66076435
+_cell_length_c   17.30222218
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NbV2FeSi2NiP2SN2
+_chemical_formula_sum   'Nb1 V2 Fe1 Si2 Ni1 P2 S1 N2'
+_cell_volume   405.44034483
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.43974491  0.95422303  0.95874678  1
+  N  N1  1  0.49768785  0.11335918  0.63959914  1
+  S  S2  1  0.00411194  0.96121996  0.03981339  1
+  P  P3  1  0.10983950  0.55922424  0.35896002  1
+  V  V4  1  0.73241301  0.39976174  0.55436555  1
+  Ni  Ni5  1  0.21822473  0.46260508  0.72909036  1
+  Si  Si6  1  0.18781205  0.62602336  0.08050950  1
+  Fe  Fe7  1  0.50685929  0.81547583  0.13731128  1
+  V  V8  1  0.49112427  0.40971924  0.16279323  1
+  Nb  Nb9  1  0.30070013  0.73120153  0.60833408  1
+  P  P10  1  0.92301790  0.74795756  0.72786269  1
+  N  N11  1  0.88644728  0.50306939  0.29659713  1

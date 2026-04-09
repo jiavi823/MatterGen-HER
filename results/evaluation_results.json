@@ -1,0 +1,48 @@
+{
+  "total_materials": 100,
+  "her_performance": {
+    "mean_delta_g_h": -0.02013308467920968,
+    "std_delta_g_h": 0.06036181832219779,
+    "mean_her_score": 0.8724773807203724,
+    "std_her_score": 0.1793950858885577,
+    "max_her_score": 1.0,
+    "min_her_score": 0.004041254966394727,
+    "high_activity_count": 79,
+    "medium_activity_count": 14,
+    "low_activity_count": 7
+  },
+  "stability": {
+    "mean_stability_score": 0.7202347305036266,
+    "std_stability_score": 0.09704703215257486,
+    "stable_count": 57,
+    "moderately_stable_count": 43,
+    "unstable_count": 0
+  },
+  "synthesis": {
+    "mean_synthesis_score": 0.663504058996559,
+    "std_synthesis_score": 0.018815381849469508
+  },
+  "overall": {
+    "mean_overall_score": 0.7669491227135579,
+    "std_overall_score": 0.07826577420773305,
+    "max_overall_score": 0.883251923375769
+  },
+  "materials": [
+    {
+      "material_id": "generated_0001",
+      "formula": "TaTi4NbVNi3TeMoPCSN2",
+      "elements": [
+        "S",
+        "Nb",
+        "Ta",
+        "Ni",
+        "Ti",
+        "N",
+        "C",
+        "Mo",
+        "P",
+        "Te",
+        "V"
+      ],
+      "cif_file": "results\\generated_structures\\generated_0001.cif",
+      "structure": 

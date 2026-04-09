@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_ZrTaTiNb3Fe2CoMoPCS
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.83712356
+_cell_length_b   5.60142601
+_cell_length_c   16.51808887
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZrTaTiNb3Fe2CoMoPCS
+_chemical_formula_sum   'Zr1 Ta1 Ti1 Nb3 Fe2 Co1 Mo1 P1 C1 S1'
+_cell_volume   355.02929219
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  C  C0  1  0.98487302  0.97109218  0.45873392  1
+  Ti  Ti1  1  0.96968904  0.10608495  0.76977312  1
+  Mo  Mo2  1  0.17261006  0.31474425  0.88762299  1
+  Fe  Fe3  1  0.74612189  0.48230381  0.29627697  1
+  P  P4  1  0.62494150  0.49099179  0.28121718  1
+  Co  Co5  1  0.93668448  0.37352653  0.31487640  1
+  Nb  Nb6  1  0.24774290  0.61342714  0.25455675  1
+  S  S7  1  0.55953829  0.41484625  0.93938321  1
+  Ta  Ta8  1  0.03041826  0.72085062  0.08933844  1
+  Fe  Fe9  1  0.83394592  0.07339647  0.48348655  1
+  Nb  Nb10  1  0.39082447  0.72804136  0.31715530  1
+  Nb  Nb11  1  0.83122520  0.21081424  0.50015924  1
+  Zr  Zr12  1  0.88772681  0.05050440  0.09195121  1

@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_ZrTa2TiCoSi2NiTeSeS
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.30788120
+_cell_length_b   5.93575756
+_cell_length_c   15.11335013
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZrTa2TiCoSi2NiTeSeS
+_chemical_formula_sum   'Zr1 Ta2 Ti1 Co1 Si2 Ni1 Te1 Se1 S1'
+_cell_volume   296.74731758
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  1  0.74519189  0.97163243  0.66676313  1
+  Co  Co1  1  0.69078572  0.04088799  0.63646669  1
+  Ta  Ta2  1  0.34883688  0.91995993  0.44692152  1
+  Te  Te3  1  0.69189334  0.70491066  0.35239950  1
+  Zr  Zr4  1  0.01837401  0.99848005  0.54523907  1
+  Si  Si5  1  0.20982794  0.02472846  0.20749914  1
+  Ni  Ni6  1  0.90569953  0.60749002  0.11326841  1
+  Ti  Ti7  1  0.03068996  0.95371842  0.84353071  1
+  Se  Se8  1  0.64884940  0.73517672  0.08664911  1
+  Si  Si9  1  0.87110767  0.33927551  0.05331314  1
+  S  S10  1  0.88310570  0.85600571  0.69457131  1
